@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "▶️ Run Patterns",
+            "request": "launch",
+            "mainClass": "com.designpatterns.Main",
+            "projectName": "patterns",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "🐛 Debug Patterns",
+            "request": "launch",
+            "mainClass": "com.designpatterns.Main",
+            "projectName": "patterns",
+            "console": "integratedTerminal",
+            "stopOnEntry": false
+        }
+    ]
+}
